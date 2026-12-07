@@ -83,7 +83,7 @@ LINE 和 KakaoTalk 可以识别并从 SplitBox 打开，暂不支持建分身。
 
 ## 下载安装
 
-1. 在 [Releases](../../releases/latest) 下载 **`SplitBox-0.8.3.dmg`**。
+1. 在 [Releases](../../releases/latest) 下载 **`SplitBox-0.8.4.dmg`**。
 2. 打开后把 **SplitBox** 拖进「应用程序」。
 3. 从「应用程序」打开 SplitBox。
 

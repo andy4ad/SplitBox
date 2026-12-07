@@ -108,7 +108,7 @@ SplitBox is built to stay out of your conversations.
 
 ## Download and install
 
-1. Download **`SplitBox-0.8.3.dmg`** from [Releases](../../releases/latest).
+1. Download **`SplitBox-0.8.4.dmg`** from [Releases](../../releases/latest).
 2. Open it and drag **SplitBox** into **Applications**.
 3. Open SplitBox from Applications.
 
@@ -123,7 +123,7 @@ You only need to do this once. The disk image also includes a **Can't Open? Read
 To check the download, compare its SHA-256 with the value listed in the release notes:
 
 ```
-shasum -a 256 ~/Downloads/SplitBox-0.8.3.dmg
+shasum -a 256 ~/Downloads/SplitBox-0.8.4.dmg
 ```
 
 ## Requirements

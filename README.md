@@ -55,7 +55,7 @@ When a service has no Mac app, or you prefer the browser, SplitBox offers the we
 Name each Split after its role (*Work*, *Personal*, *Sales 1*, *Brand Account*, *Client A*) and pick a color. The name and color follow the Split everywhere: in both views and in the menu bar. No more guessing which window belongs to which account.
 
 ### Organize by app or by account
-- **By App** shows each app with its original account and all its Splits underneath, plus what is installed, what is running and what needs an update.
+- **By App** shows each app with its original account, current version and all its Splits underneath, staying completely clutter-free when everything is up to date.
 - **By Account** shows every account across every app in one list, with the time each was last opened, so you can think in terms of people and roles rather than apps.
 
 ### Switch in one click
@@ -64,8 +64,8 @@ See which Splits are running at a glance (a solid green dot means running). Open
 ### Menu bar access
 SplitBox can live in the menu bar, so you can jump to any Split without opening the main window. You can also have it open at login and choose which view it starts in.
 
-### Updates without losing anything
-When an app you use releases a new version, SplitBox can update the original and bring its Splits up to date while keeping chat history and sign-in data. If you delete a Split, its account data is kept, so creating that Split again reconnects it.
+### One-click Split sync and self-healing repair
+Update your original apps normally (in-app or via the App Store). SplitBox checks local versions automatically and offers one-click **Update Splits** whenever the original is newer—gracefully closing running Splits, rebuilding from your local original with automatic rollback protection, keeping chat history and sign-in data intact, and reopening every Split that was running. Background auto-update protection helps prevent Splits from being overwritten; if one ever is, SplitBox detects it and offers one-click **Repair Split**. Deleting a Split keeps its local account data intact so recreating it reconnects cleanly.
 
 ### Light, Dark or automatic
 Choose **Light**, **Dark**, **System**, or **Auto by Time** with your own day and night hours. The interface is available in English and Simplified Chinese.
@@ -101,14 +101,14 @@ Web Splits require Google Chrome. Mac app Splits require the official app to be 
 
 SplitBox is built to stay out of your conversations.
 
-- **It runs entirely on your Mac.** No sign-up, no SplitBox server, no analytics, no tracking.
+- **It runs entirely on your Mac.** No sign-up, no SplitBox server, no analytics, no tracking, and **no background network requests**.
 - **It never reads, collects or uploads your chats.** Each Split's data stays in its own folder on your Mac.
-- **When SplitBox itself goes online:** only to check for or download official app updates from each app's own official servers, to open Web Splits in Chrome, or to open an app's official download page in your browser when you click a download button.
+- **When SplitBox opens the web:** only when you open a Web Split in Chrome, or when you explicitly click a download button to visit an app's official download page in your browser. Version checks run purely locally against the apps already installed on your Mac.
 - The apps you run inside Splits still connect to their own services as usual. That is between you and those services.
 
 ## Download and install
 
-1. Download **`SplitBox-0.8.4.dmg`** from [Releases](../../releases/latest).
+1. Download **`SplitBox-0.9.3.dmg`** from [Releases](../../releases/latest).
 2. Open it and drag **SplitBox** into **Applications**.
 3. Open SplitBox from Applications.
 
@@ -123,7 +123,7 @@ You only need to do this once. The disk image also includes a **Can't Open? Read
 To check the download, compare its SHA-256 with the value listed in the release notes:
 
 ```
-shasum -a 256 ~/Downloads/SplitBox-0.8.4.dmg
+shasum -a 256 ~/Downloads/SplitBox-0.9.3.dmg
 ```
 
 ## Requirements
@@ -146,7 +146,7 @@ Yes. It is free for personal and business use. There is no paid tier, no account
 No. SplitBox is free closed-source software. This repository hosts the official downloads, release notes and license.
 
 **Will SplitBox see my messages?**
-No. SplitBox only starts, organizes and updates the apps. Your chats are handled by each app and stored in each Split's own local folder.
+No. SplitBox only starts, organizes and syncs your local apps. Your chats are handled by each app and stored in each Split's own local folder.
 
 **Can using Splits get my account restricted?**
 Running several accounts at once is not an official feature of most of these apps, and each service has its own terms. Depending on those terms, an account may be restricted. Use SplitBox at your own discretion.

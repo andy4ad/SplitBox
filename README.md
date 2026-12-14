@@ -54,9 +54,12 @@ When a service has no Mac app, or you prefer the browser, SplitBox offers the we
 ### Name every Split your way
 Name each Split after its role (*Work*, *Personal*, *Sales 1*, *Brand Account*, *Client A*) and pick a color. The name and color follow the Split everywhere: in both views and in the menu bar. No more guessing which window belongs to which account.
 
+### Launch original apps and web apps directly
+No Splits required to get started. Open any installed Mac app or click **Open Web Version** to launch web-only services (X, Instagram, TikTok, Facebook, RedNote, Messenger) and uninstalled services (WhatsApp, Telegram, Discord, Zalo, Douyin) right in your default browser using your existing sign-in. Toggle **Add to Launcher** on the web services you use most to show them alongside your Mac apps and Splits in **By Account** and the menu bar.
+
 ### Organize by app or by account
 - **By App** shows each app with its original account, current version and all its Splits underneath, staying completely clutter-free when everything is up to date.
-- **By Account** shows every account across every app in one list, with the time each was last opened, so you can think in terms of people and roles rather than apps.
+- **By Account** shows your installed original apps, pinned web services and Splits across every app in one unified launcher, so you can think in terms of people and roles rather than apps.
 
 ### Switch in one click
 See which Splits are running at a glance (a solid green dot means running). Open a Split, switch to it, close it, rename it or show it in Finder in a single click. Use **Open All** to start your whole setup at once.
@@ -103,12 +106,12 @@ SplitBox is built to stay out of your conversations.
 
 - **It runs entirely on your Mac.** No sign-up, no SplitBox server, no analytics, no tracking, and **no background network requests**.
 - **It never reads, collects or uploads your chats.** Each Split's data stays in its own folder on your Mac.
-- **When SplitBox opens the web:** only when you open a Web Split in Chrome, or when you explicitly click a download button to visit an app's official download page in your browser. Version checks run purely locally against the apps already installed on your Mac.
+- **When SplitBox opens the web:** only when you open a Web Split in Chrome, click **Open Web Version** in your default browser, or explicitly click a download button to visit an app's official download page. Version checks run purely locally against the apps already installed on your Mac.
 - The apps you run inside Splits still connect to their own services as usual. That is between you and those services.
 
 ## Download and install
 
-1. Download **`SplitBox-0.9.3.dmg`** from [Releases](../../releases/latest).
+1. Download **`SplitBox-0.9.4.dmg`** from [Releases](../../releases/latest).
 2. Open it and drag **SplitBox** into **Applications**.
 3. Open SplitBox from Applications.
 
@@ -123,7 +126,7 @@ You only need to do this once. The disk image also includes a **Can't Open? Read
 To check the download, compare its SHA-256 with the value listed in the release notes:
 
 ```
-shasum -a 256 ~/Downloads/SplitBox-0.9.3.dmg
+shasum -a 256 ~/Downloads/SplitBox-0.9.4.dmg
 ```
 
 ## Requirements
